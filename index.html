@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tana Swari</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #020617, #0f172a);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 420px;
+      margin: auto;
+      padding: 40px 20px;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo {
+      width: 170px;
+      margin-bottom: 10px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    h1 {
+      margin: 10px 0 5px;
+      font-size: 26px;
+    }
+
+    .desc {
+      font-size: 14px;
+      opacity: 0.75;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: block;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      color: white;
+      text-decoration: none;
+      padding: 15px;
+      margin: 12px 0;
+      border-radius: 14px;
+      font-weight: bold;
+      transition: 0.25s;
+      border: 1px solid #334155;
+    }
+
+    .btn:hover {
+      transform: scale(1.03);
+      background: linear-gradient(135deg, #334155, #1e293b);
+    }
+
+    .location {
+      font-size: 13px;
+      opacity: 0.6;
+      margin-top: 8px;
+      margin-bottom: 20px;
+      display: block;
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .location:hover {
+      opacity: 1;
+    }
+
+    .section {
+      margin-top: 25px;
+      background: rgba(30, 41, 59, 0.6);
+      padding: 20px;
+      border-radius: 18px;
+      backdrop-filter: blur(6px);
+      border: 1px solid #334155;
+      animation: fadeIn 1.2s ease;
+    }
+
+    .section h2 {
+      margin-top: 0;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .produk-desc {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #020617, #0f172a);
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: bold;
+      border: 1px solid #334155;
+      transition: 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-4px) scale(1.03);
+      border-color: #38bdf8;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+    }
+
+    .closing {
+      margin-top: 18px;
+      font-size: 14px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <img src="logo.png" alt="Logo Tana Swari" class="logo">
+
+    <h1>Tana Swari</h1>
+
+    <div class="desc">
+      Service • Tukar Tambah • Pembuatan Gamelan Baru
+    </div>
+
+    <a class="btn" href="https://wa.me/6285790905313">
+      📞 WhatsApp
+    </a>
+
+    <a class="btn" href="https://instagram.com/tanaswari">
+      📸 Instagram
+    </a>
+
+    <a class="btn" href="https://tiktok.com/@tanaswari">
+      🎵 TikTok
+    </a>
+
+    <!-- LOKASI BISA DIKLIK -->
+    <a class="location" 
+       href="https://maps.google.com/?q=Denpasar+Timur+Jepun+Pipil" 
+       target="_blank">
+      📍 Denpasar Timur, Jepun Pipil
+    </a>
+
+    <!-- PRODUK -->
+    <div class="section">
+      <h2>🎼 Produk Tana Swari</h2>
+
+      <div class="produk-desc">
+        Menjual berbagai <b>Jenis Gamelan Bali</b>:
+      </div>
+
+      <div class="grid">
+        <div class="card">Gender</div>
+        <div class="card">Tawa-tawa</div>
+        <div class="card">Reong</div>
+        <div class="card">Ceng-ceng</div>
+        <div class="card">Gong</div>
+        <div class="card">Kempur</div>
+        <div class="card">Bende</div>
+        <div class="card">Klenang</div>
+        <div class="card">Kemong Gantung / Klentong</div>
+        <div class="card">Kajar</div>
+        <div class="card">Kempli</div>
+      </div>
+
+      <div class="produk-desc" style="margin-top:15px;">
+        ✅ Tukar Tambah • ✅ Service • ✅ Pembuatan Baru
+      </div>
+
+      <div class="produk-desc">
+        <b>Melayani Pesanan Tambahan:</b><br>
+        Tali Ceng-ceng • Penggandongan Reong •  
+        Pengandongan Kendang • dan lainnya
+      </div>
+
+      <div class="closing">
+        Serius ingin memesan?<br>
+        Hubungi kami via WhatsApp
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
